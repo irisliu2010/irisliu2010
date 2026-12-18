@@ -1,6 +1,6 @@
 # Iris Liu
 
-High school student at **United World College Changshu China (UWC CSC)** (previously **University School of Milwaukee**) and **SUMaC 2026** participant. My work sits at the intersection of **pure mathematics**, **physics-based optimization**, and **quantitative modeling of transportation and human-centered systems**.
+High school student at **United World College Changshu (UWC CSC)** (previously **University School of Milwaukee**), **SUMaC 2026**,  **ROSS 2025** participant. My work sits at the intersection of **pure mathematics**, **physics-based optimization**, and **quantitative modeling of human-centered systems**.
 
 ## Selected Research & Projects
 
